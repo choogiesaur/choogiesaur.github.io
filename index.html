@@ -1,118 +1,257 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<title>Firas Sattar - Software Engineer Portfolio</title>
-		<meta charset="UTF-8" />
-		<link rel="stylesheet" type="text/css" href="style.css" />
+		<meta name="description" content="Firas Sattar is a software engineer with 7+ years across marketing, healthcare, and fintech.">
+		<meta name="theme-color" content="#140b04">
 		<link rel="icon" href="images/frogicon.png">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap">
+		<link rel="stylesheet" href="style.css">
+		<!-- Without JavaScript the tabs are links down one long page. -->
+		<script>document.documentElement.classList.add("js")</script>
 	</head>
 
 	<body>
-		<!-- SECTION: bio -->
-		<img src="images/self.png" height="335" width="250" class="center"></img>
-		<h2 class="intro-tagline">
-			Hello! <span class="name">I'm Firas!</span> 🧑🏾‍💻 <br>
-			I build software that scales and software that matters — from HIPAA-compliant medical imaging tools to blockchain payment infrastructure. 7+ years across marketing, healthcare, and fintech. Open to new opportunities! 🚀</h2>
+		<nav aria-label="Sections">
+			<a href="#status">Status</a>
+			<a href="#projects">Projects</a>
+			<a href="#skills">Skills</a>
+			<a href="#experience">Experience</a>
+			<a href="#hobbies">Hobbies</a>
+		</nav>
 
-		<!-- SECTION: contact info -->
-		<div class="contact-info">
-			<h3> Say hello: </h3>
-			<span><a href="resume.pdf" target="_blank">resume</a></span>
-			<!-- <span><a href="https://www.instagram.com/your-instagram/" target="_blank">instagram</a></span> -->
-			<!-- <span><a href="https://www.twitter.com/your-twitter/" target="_blank">twitter</a></span> -->
-			<span><a href="https://www.linkedin.com/in/fsattar/" target="_blank">linkedin</a></span>
-			<span><a href="https://www.github.com/choogiesaur" target="_blank">github</a></span>
-			<span><a href="mailto:firas.a.sattar@gmail.com">email</a></span>
-		</div>
+		<main>
+			<!-- SECTION: bio and contact info -->
+			<section id="status">
+				<div class="portrait"><img src="images/self.jpg" width="758" height="1000" alt="Portrait of Firas"></div>
+				<div>
+					<h1>Hello! I'm Firas!</h1>
+					<p class="tagline" id="tagline">I build software that scales and software that matters — from HIPAA-compliant medical imaging tools to blockchain payment infrastructure. 7+ years across marketing, healthcare, and fintech. Open to new opportunities!</p>
+					<h2>Say hello</h2>
+					<ul class="contact">
+						<li><a class="row" href="resume.pdf" target="_blank">Resume</a></li>
+						<li><a class="row" href="https://www.linkedin.com/in/fsattar/" target="_blank" rel="noopener">LinkedIn</a></li>
+						<li><a class="row" href="https://www.github.com/choogiesaur" target="_blank" rel="noopener">GitHub</a></li>
+						<li><a class="row" href="mailto:firas.a.sattar@gmail.com">Email</a></li>
+					</ul>
+				</div>
+			</section>
 
-		<!-- SECTION: projects -->
-		<h3 class="sub-header">🛠️ Passion Projects:</h3>
-		<ul>
-			<li><a href="https://starcadet.firas.casa/" target="_blank">Star Cadet: A Machine Learning Intro 🚀 <b>(New!)</b></a></li>
-			<li><a href="https://huggingface.co/spaces/fsattar/brain-tumor-classification" target="_blank">MRI Brain Tumor Classifier 🧠 <b>(New!)</b></a></li>
-			<li><a href="https://barbell.firas.casa/" target="_blank">Barbell Weight Visualizer 🏋🏾 <b>(New!)</b></a></li>
-			<li><a href="https://penguins.firas.casa/" target="_blank">Penguins vs Puffins Classifier 🐧 </a></li>
-			<li><a href="https://www.firas.casa/pso-character-editor/web/" target="_blank">Phantasy Star Online Save Editor 💾 <b>(New!)</b></a></li>
-			<li><a href="https://github.com/choogiesaur/pso-resilience" target="_blank">PSO Resilience</a></li>
-			<li><a href="https://github.com/choogiesaur/pso-utils" target="_blank">Phantasy Star Online Python Utils</a></li>
-			<li><a href="https://github.com/choogiesaur/hgss-shiny-modifier" target="_blank">Pokemon HG/SS Shiny Encounter Rate Editor</a></li>
-			<li><a href="https://github.com/choogiesaur/mario64hacks" target="_blank">Mario 64 Hacks</a></li>
-		</ul>
-		
-		<!-- SECTION: skills -->
-		<h3 class="sub-header">📖 Skills:</h3>
-		<ul>
-			<li>Languages: (Main) Python, Java, TypeScript, HTML/CSS (Familiar) C, C#, C++, Go, Ruby, Solidity</li>
-			<li>Tools/Frameworks/Libraries: Git, FastAPI, Flask, Spring, React.js, Jupyter, numpy, pandas, fastai, PyTorch, opencv, MATLAB</li>
-			<li>Database/Search: MongoDB, PostgreSQL, Oracle, Elasticsearch</li>
-			<li>Cloud/Infrastructure: Docker, Kubernetes, Helm, AWS, GCP</li>
-			<li>Medical domain-specific: DICOM protocol, dcmtk, pydicom</li>
-		</ul>
+			<!-- SECTION: projects. The first .row is selected at load; style.css
+			     allows for up to 20 rows in a list. -->
+			<section id="projects">
+				<h2>Passion projects</h2>
+				<ul class="picker">
+				<li>
+					<a class="row" href="https://starcadet.firas.casa/" target="_blank" rel="noopener">Star Cadet: A Machine Learning Intro <b>New</b></a>
+					<div class="detail">
+						<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 8c14 12 18 30 14 52H36C32 38 36 20 50 8zM36 46 22 62v14l14-8M64 46l14 16v14l-14-8M44 68l6 22 6-22"/><circle cx="50" cy="34" r="7"/></svg>
+						<p>A gesture-controlled arcade game that uses pose detection to introduce kids to machine learning.</p>
+						<p class="dim">p5.js, Teachable Machine</p>
+					</div>
+				</li>
+				<li>
+					<a class="row" href="https://huggingface.co/spaces/fsattar/brain-tumor-classification" target="_blank" rel="noopener">MRI Brain Tumor Classifier <b>New</b></a>
+					<div class="detail">
+						<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 18c-8-9-24-5-25 7-12 3-14 18-6 25-6 10 1 23 13 23 4 10 16 10 18 2zM50 18c8-9 24-5 25 7 12 3 14 18 6 25 6 10-1 23-13 23-4 10-16 10-18 2zM50 18v57M25 25c0 8 6 12 12 11M75 25c0 8-6 12-12 11M32 73c-1-9 4-13 10-13M68 73c1-9-4-13-10-13"/></svg>
+						<p>A deep learning model that classifies brain tumors from MRI scans. Try it in the browser.</p>
+						<p class="dim">fastai, Gradio</p>
+					</div>
+				</li>
+				<li>
+					<a class="row" href="https://barbell.firas.casa/" target="_blank" rel="noopener">Barbell Weight Visualizer <b>New</b></a>
+					<div class="detail">
+						<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M4 50h92M24 24v52h-8V24zM36 32v36h-8V32zM76 24v52h8V24zM64 32v36h8V32z"/></svg>
+						<p>Type a target weight and see which plates to load on each side of the bar.</p>
+						<p class="dim">React, TypeScript, Tailwind CSS</p>
+					</div>
+				</li>
+				<li>
+					<a class="row" href="https://penguins.firas.casa/" target="_blank" rel="noopener">Penguins vs Puffins Classifier</a>
+					<div class="detail">
+						<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 10c-14 0-18 12-18 24-8 12-10 26-8 40l8-8c2 12 8 20 18 20s16-8 18-20l8 8c2-14 0-28-8-40 0-12-4-24-18-24zM50 34c-10 6-13 20-10 38M50 34c10 6 13 20 10 38M44 28l6 7 6-7zM40 90h8M52 90h8"/><circle cx="42" cy="22" r="1.5"/><circle cx="58" cy="22" r="1.5"/></svg>
+						<p>An image classifier that settles whether your bird is a penguin or a puffin.</p>
+						<p class="dim">Image classification</p>
+					</div>
+				</li>
+				<li>
+					<a class="row" href="https://www.firas.casa/pso-character-editor/web/" target="_blank" rel="noopener">Phantasy Star Online Save Editor <b>New</b></a>
+					<div class="detail">
+						<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M22 10h46l12 12v68H22zM34 10v24h30V10M54 15v13M32 52h38v38H32zM39 62h24M39 71h24M39 80h15"/></svg>
+						<p>Edit PSO characters, items, quests and cards from GameCube and Dreamcast saves. Everything runs in your browser.</p>
+						<p class="dim">JavaScript, reverse engineering</p>
+					</div>
+				</li>
+				<li>
+					<a class="row" href="https://github.com/choogiesaur/pso-resilience" target="_blank" rel="noopener">PSO Resilience</a>
+					<div class="detail">
+						<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M78 10 38 56l8 8 40-46V10zM30 52l20 20M34 64 16 82l4 6 6-2 14-16"/></svg>
+						<p>A gameplay mod for Phantasy Star Online Episodes I &amp; II on GameCube: more experience, relaxed rare drops, and custom gear, enemies and quests in the works.</p>
+						<p class="dim">ROM hacking</p>
+					</div>
+				</li>
+				<li>
+					<a class="row" href="https://github.com/choogiesaur/pso-utils" target="_blank" rel="noopener">Phantasy Star Online Python Utils</a>
+					<div class="detail">
+						<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 10 86 28v42L50 90 14 70V28zM14 28l36 20 36-20M50 48v42M32 19l36 20v14"/></svg>
+						<p>Tools to unpack, modify and repack the archives and quests used by Phantasy Star Online on GameCube.</p>
+						<p class="dim">Python</p>
+					</div>
+				</li>
+				<li>
+					<a class="row" href="https://github.com/choogiesaur/hgss-shiny-modifier" target="_blank" rel="noopener">Pokemon HG/SS Shiny Encounter Rate Editor</a>
+					<div class="detail">
+						<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M42 14c2 22 8 28 30 30-22 2-28 8-30 30-2-22-8-28-30-30 22-2 28-8 30-30zM74 58c1 11 5 15 16 16-11 1-15 5-16 16-1-11-5-15-16-16 11-1 15-5 16-16z"/></svg>
+						<p>Set the shiny encounter rate in Pokemon HeartGold and SoulSilver, with automatic game version detection.</p>
+						<p class="dim">Python</p>
+					</div>
+				</li>
+				<li>
+					<a class="row" href="https://github.com/choogiesaur/mario64hacks" target="_blank" rel="noopener">Mario 64 Hacks</a>
+					<div class="detail">
+						<svg viewBox="0 0 100 100" aria-hidden="true"><path d="m50 10 12 27 29 3-22 20 6 29-25-15-25 15 6-29L9 40l29-3zM43 46v10M57 46v10"/></svg>
+						<p>Patches that switch on Super Mario 64&#x27;s hidden debug level select and give its stages their proper English names.</p>
+						<p class="dim">ROM hacking</p>
+					</div>
+				</li>
+				</ul>
+			</section>
 
-		<!-- SECTION: work experience -->
-		<h3 class="sub-header">🧑🏾‍💼 Work Experience:</h3>
-		<h4>CREA Interactivity, Educational Game Developer &amp; Coding Instructor (July 2026 – Present)</h4>
-		<ul>
-			<li>Built <a href="https://starcadet.firas.casa/" target="_blank">Star Cadet</a>, a gesture-controlled p5.js arcade game powered by Teachable Machine pose detection, to introduce children to machine learning during a 4-week weekday summer camp. Auto-deployed to DigitalOcean via GitHub Actions CI/CD.</li>
-			<li>Teach weekly 1-hour Python sessions to kids ages 5–9, pairing slide-based lessons with Jupyter notebook exercises on a local Chromebook lab and game-themed problems (Minecraft, Pokémon, Fortnite) to keep young learners engaged.</li>
-			<li>Designed a tiered coding curriculum for ages 4–12 spanning Scratch, unplugged "human robot" programming exercises, and hands-on Teachable Machine model-training labs.</li>
-		</ul>
-		<h4>Feathr Inc., Principal Product Support Engineer (October 2023 – October 2024)</h4>
-		<ul>
-			<li>Led triage team efforts in identifying recurring ticket patterns and surfacing underlying systemic issues, coordinating code fixes that resolved root causes before they escalated into widespread outages.</li>
-			<li>Resolved customer-reported defects across a full-stack TypeScript/React/Flask application by reproducing issues end-to-end, inspecting application traffic, and tracing root causes to backend Python code — delivering targeted fixes with minimal disruption.</li>
-			<li>Developed and enhanced customer-facing features spanning campaign editors, fundraising page builders, forms, and email tooling — including self-service asset deletion flows that reduced support ticket volume and improved platform autonomy for users.</li>
-		</ul>
-		<h4>Danni Pose Studios Inc., Senior Technology Consultant (August 2023 – Present)</h4>
-		<ul>
-			<li>Advising on software architecture & usability, building software MVPs for a small team at an early-stage startup. (Mobile app & general software architecture)</li>
-		</ul>
-		<h4>codementor.io, Coding Mentor (Jan 2022 – Present)</h4>
-		<ul>
-			<li>I provide 1:1 mentoring via Zoom for Python, Java, and general programming concepts. I also code your spec'd out freelance projects from scratch. Hire me on codementor.io!</li>
-			<li>Types of projects I like:</li>
-			      <li>  - Python scripts that solve some manual problem for your business!</li>
-			      <li>  - Interactive tweet bots</li>
-			      <li>  - Image processing/manipulation</li>
-			      <li>  - Deep learning/data classification</li>
-		</ul>
+			<!-- SECTION: skills -->
+			<section id="skills">
+				<h2>Skills</h2>
+				<dl>
+					<div><dt>Main languages</dt><dd>Python, Java, TypeScript, HTML/CSS</dd></div>
+					<div><dt>Familiar languages</dt><dd>C, C#, C++, Go, Ruby, Solidity</dd></div>
+					<div><dt>Tools, frameworks and libraries</dt><dd>Git, FastAPI, Flask, Spring, React.js, Jupyter, numpy, pandas, fastai, PyTorch, opencv, MATLAB</dd></div>
+					<div><dt>Database and search</dt><dd>MongoDB, PostgreSQL, Oracle, Elasticsearch</dd></div>
+					<div><dt>Cloud and infrastructure</dt><dd>Docker, Kubernetes, Helm, AWS, GCP</dd></div>
+					<div><dt>Medical domain</dt><dd>DICOM protocol, dcmtk, pydicom</dd></div>
+				</dl>
+			</section>
 
-		<h4>Fin3 Technologies Inc., Blockchain Engineer (March 2022 – July 2022)</h4>
-		<ul>
-			<li>Built Java payment infrastructure connecting flagship banking software with crypto networks like Stellar and Provenance, collaborating frequently with third-party development teams to meet strict regulatory requirements.</li>
-			<li>Built a robust framework for custodial wallet management using Fortanix to handle secure creation and cycling of keys.</li>
-			<li>Increased developer team efficiency by automating CI/CD and application build workflows using GitHub Actions.</li>
-		</ul>
+			<!-- SECTION: work experience -->
+			<section id="experience">
+				<h2>Work experience</h2>
+				<ul class="picker">
+				<li>
+					<button class="row" type="button">CREA Interactivity</button>
+					<div class="detail">
+						<h3>Educational Game Developer &amp; Coding Instructor</h3>
+						<p class="dim">CREA Interactivity, July 2026 – Present</p>
+						<ul>
+							<li>Built <a href="https://starcadet.firas.casa/" target="_blank" rel="noopener">Star Cadet</a>, a gesture-controlled p5.js arcade game powered by Teachable Machine pose detection, to introduce children to machine learning during a 4-week weekday summer camp. Auto-deployed to DigitalOcean via GitHub Actions CI/CD.</li>
+							<li>Teach weekly 1-hour Python sessions to kids ages 5–9, pairing slide-based lessons with Jupyter notebook exercises on a local Chromebook lab and game-themed problems (Minecraft, Pokémon, Fortnite) to keep young learners engaged.</li>
+							<li>Designed a tiered coding curriculum for ages 4–12 spanning Scratch, unplugged "human robot" programming exercises, and hands-on Teachable Machine model-training labs.</li>
+						</ul>
+					</div>
+				</li>
+				<li>
+					<button class="row" type="button">Feathr Inc.</button>
+					<div class="detail">
+						<h3>Principal Product Support Engineer</h3>
+						<p class="dim">Feathr Inc., October 2023 – October 2024</p>
+						<ul>
+							<li>Led triage team efforts in identifying recurring ticket patterns and surfacing underlying systemic issues, coordinating code fixes that resolved root causes before they escalated into widespread outages.</li>
+							<li>Resolved customer-reported defects across a full-stack TypeScript/React/Flask application by reproducing issues end-to-end, inspecting application traffic, and tracing root causes to backend Python code — delivering targeted fixes with minimal disruption.</li>
+							<li>Developed and enhanced customer-facing features spanning campaign editors, fundraising page builders, forms, and email tooling — including self-service asset deletion flows that reduced support ticket volume and improved platform autonomy for users.</li>
+						</ul>
+					</div>
+				</li>
+				<li>
+					<button class="row" type="button">Danni Pose Studios Inc.</button>
+					<div class="detail">
+						<h3>Senior Technology Consultant</h3>
+						<p class="dim">Danni Pose Studios Inc., August 2023 – Present</p>
+						<ul>
+							<li>Advising on software architecture &amp; usability, building software MVPs for a small team at an early-stage startup. (Mobile app &amp; general software architecture)</li>
+						</ul>
+					</div>
+				</li>
+				<li>
+					<button class="row" type="button">codementor.io</button>
+					<div class="detail">
+						<h3>Coding Mentor</h3>
+						<p class="dim">codementor.io, Jan 2022 – Present</p>
+						<ul>
+							<li>I provide 1:1 mentoring via Zoom for Python, Java, and general programming concepts. I also code your spec'd out freelance projects from scratch. Hire me on codementor.io!</li>
+							<li>Types of projects I like:<ul><li>Python scripts that solve some manual problem for your business!</li><li>Interactive tweet bots</li><li>Image processing/manipulation</li><li>Deep learning/data classification</li></ul></li>
+						</ul>
+					</div>
+				</li>
+				<li>
+					<button class="row" type="button">Fin3 Technologies Inc.</button>
+					<div class="detail">
+						<h3>Blockchain Engineer</h3>
+						<p class="dim">Fin3 Technologies Inc., March 2022 – July 2022</p>
+						<ul>
+							<li>Built Java payment infrastructure connecting flagship banking software with crypto networks like Stellar and Provenance, collaborating frequently with third-party development teams to meet strict regulatory requirements.</li>
+							<li>Built a robust framework for custodial wallet management using Fortanix to handle secure creation and cycling of keys.</li>
+							<li>Increased developer team efficiency by automating CI/CD and application build workflows using GitHub Actions.</li>
+						</ul>
+					</div>
+				</li>
+				<li>
+					<button class="row" type="button">IBIS Inc. – EICON</button>
+					<div class="detail">
+						<h3>Software Engineer</h3>
+						<p class="dim">IBIS Inc. – EICON, Nov 2017 – March 2022</p>
+						<ul>
+							<li>Conducted R&amp;D on medical image de-identification, securing a $400,000 grant (SBIR 411 and 427) and delivering an AI-powered medical image anonymizer that enabled HIPAA-compliant use of patient data in cancer research applications.</li>
+							<li>Created containerized Python + FastAPI application for secure medical data transmission and retrieval using Elasticsearch, meeting sub-second performance requirements.</li>
+							<li>Contributed to a successful audit through rigorous system testing and validation efforts. (21CFR Part 11)</li>
+						</ul>
+					</div>
+				</li>
+				<li>
+					<button class="row" type="button">IDT Corporation</button>
+					<div class="detail">
+						<h3>Software Engineer, Products and Services Platform</h3>
+						<p class="dim">IDT Corporation, Jul. 2016 – Nov 2017</p>
+						<ul>
+							<li>Created configurable call simulators for testing flagship calling app Boss Revolution Mobile.</li>
+							<li>Built and maintained Java modules within a large-scale calling app to assess customer account standing and dynamically manage service eligibility.</li>
+							<li>Inherited and maintained WebAdmin, a full-stack account management dashboard built in Typescript and React.js, adding responsive sorting and filtering features to streamline support team workflows.</li>
+						</ul>
+					</div>
+				</li>
+				<li>
+					<button class="row" type="button">IDT Corporation (Intern)</button>
+					<div class="detail">
+						<h3>Software Engineering Intern</h3>
+						<p class="dim">IDT Corporation, Summer 2014, Summer 2015</p>
+						<ul>
+							<li>Developed an Oracle database-querying application in Python for monitoring telecom network traffic and generating alerts based on traffic conditions.</li>
+							<li>Wrote Python scripts to search Call Detail Records on Unix-based systems using regex-matching.</li>
+						</ul>
+					</div>
+				</li>
+				</ul>
+			</section>
 
-		<h4>IBIS Inc. – EICON, Software Engineer (Nov 2017 – March 2022)</h4>
-		<ul>
-			<li>Conducted R&D on medical image de-identification, securing a $400,000 grant (SBIR 411 and 427) and delivering an AI-powered medical image anonymizer that enabled HIPAA-compliant use of patient data in cancer research applications.</li>
-			<li>Created containerized Python + FastAPI application for secure medical data transmission and retrieval using Elasticsearch, meeting sub-second performance requirements.</li>
-			<li>Contributed to a successful audit through rigorous system testing and validation efforts. (21CFR Part 11)</li>
-		</ul>
+			<!-- SECTION: hobbies -->
+			<section id="hobbies">
+				<h2>Hobbies</h2>
+				<ul class="plain">
+					<li>Visual art (painting, drawing, ceramics)</li>
+					<li>Aquarium, terrarium, vivarium scaping</li>
+					<li>Recording music (guitar, piano, voice)</li>
+					<li>Hiking, nature, travel</li>
+					<li>Video games &amp; modding</li>
+				</ul>
+			</section>
+		</main>
 
-		<h4>IDT Corporation (Products and Services Platform), Software Engineer (Jul. 2016 – Nov 2017)</h4>
-		<ul>
-			<li>Created configurable call simulators for testing flagship calling app Boss Revolution Mobile.</li>
-			<li>Built and maintained Java modules within a large-scale calling app to assess customer account standing and dynamically manage service eligibility.</li>
-			<li>Inherited and maintained WebAdmin, a full-stack account management dashboard built in Typescript and React.js, adding responsive sorting and filtering features to streamline support team workflows.</li>
-		</ul>
+		<footer>
+			<span>7+ years experience</span>
+			<span>Open to new opportunities</span>
+			<time id="clock"></time>
+		</footer>
 
-		<h4>IDT Corporation, Software Engineering Intern (Summer 2014, Summer 2015)</h4>
-		<ul>
-			<li>Developed an Oracle database-querying application in Python for monitoring telecom network traffic and generating alerts based on traffic conditions.</li>
-			<li>Wrote Python scripts to search Call Detail Records on Unix-based systems using regex-matching.</li>
-		</ul>
-		
-		<!-- SECTION: hobbies -->
-		<h3 class="sub-header">🎨 Hobbies:</h3>
-		<ul>
-			<li>Visual art (painting, drawing, ceramics)</li>
-			<li>Aquarium, terrarium, vivarium scaping
-			<li>Recording music (guitar, piano, voice)</li>
-			<li>Hiking, nature, travel</li>
-      <li>Video games & modding</li>
-		</ul>
+		<script src="script.js"></script>
 	</body>
 </html>
